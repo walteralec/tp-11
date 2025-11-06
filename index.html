@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cerro Colorado - Turismo Cultural</title>
+
+    <!-- ✅ Bootstrap 5 -->
+    <link 
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" 
+        rel="stylesheet">
+</head>
+<body>
+
+<!-- ✅ NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">Cerro Colorado</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+      data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false"
+      aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#historia">Historia</a></li>
+        <li class="nav-item"><a class="nav-link" href="#galeria">Galería</a></li>
+        <li class="nav-item"><a class="nav-link" href="#turismo">Turismo</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+<!-- ✅ SLIDER -->
+<div id="carouselExampleIndicators" class="carousel slide" data-bs-ride="carousel">
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2"></button>
+  </div>
+
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/4/4c/Cerro_Colorado_Cordoba.jpg" class="d-block w-100" style="height:60vh; object-fit:cover;">
+    </div>
+    <div class="carousel-item">
+      <img src="https://i.ytimg.com/vi/1NBXzuDUFcM/maxresdefault.jpg" class="d-block w-100" style="height:60vh; object-fit:cover;">
+    </div>
+    <div class="carousel-item">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/b/ba/Museo_Atahualpa_Yupanqui.JPG" class="d-block w-100" style="height:60vh; object-fit:cover;">
+    </div>
+  </div>
+
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon"></span>
+  </button>
+
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+    <span class="carousel-control-next-icon"></span>
+  </button>
+</div>
+
+
+<!-- ✅ SECCIÓN TEXTO + IMAGEN -->
+<section id="historia" class="container my-5">
+  <div class="row align-items-center">
+    <div class="col-md-6">
+      <h2>Historia y Cultura</h2>
+      <p>
+        Cerro Colorado, en la provincia de Córdoba (Argentina), es una región 
+        conocida por su legado cultural, sus pictografías indígenas y por ser 
+        el hogar de Atahualpa Yupanqui, uno de los músicos más influyentes del 
+        folclore argentino.
+      </p>
+      <p>
+        Las sierras coloradas, la naturaleza y la historia se combinan para 
+        ofrecer una experiencia única a los visitantes.
+      </p>
+    </div>
+    <div class="col-md-6">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/4/4c/Cerro_Colorado_Cordoba.jpg" 
+      class="img-fluid rounded shadow">
+    </div>
+  </div>
+</section>
+
+
+<!-- ✅ GALERÍA MULTIMEDIA -->
+<section id="galeria" class="container my-5">
+  <h2 class="text-center mb-4">Galería Multimedia</h2>
+
+  <div class="row g-4">
+    <!-- VIDEO -->
+    <div class="col-md-6">
+      <div class="ratio ratio-16x9">
+        <iframe src="https://www.youtube.com/embed/zuGoZmWiDRQ" allowfullscreen></iframe>
+      </div>
+    </div>
+
+    <!-- AUDIO -->
+    <div class="col-md-6">
+      <h5>Música de Atahualpa</h5>
+      <audio controls class="w-100">
+        <source src="https://www.bensound.com/bensound-music/bensound-sadday.mp3" type="audio/mpeg">
+      </audio>
+    </div>
+  </div>
+</section>
+
+
+<!-- ✅ CARDS TURISMO -->
+<section id="turismo" class="container my-5">
+  <h2 class="text-center mb-4">Lugares para visitar</h2>
+
+  <div class="row g-4">
+
+    <div class="col-md-4">
+      <div class="card">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/b/ba/Museo_Atahualpa_Yupanqui.JPG" class="card-img-top">
+        <div class="card-body">
+          <h5 class="card-title">Casa Museo de Atahualpa Yupanqui</h5>
+          <p class="card-text">Espacio cultural histórico, dedicado a la vida del músico.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/4/4c/Cerro_Colorado_Cordoba.jpg" class="card-img-top">
+        <div class="card-body">
+          <h5 class="card-title">Senderismo</h5>
+          <p class="card-text">Caminatas entre montes rojos llenos de naturaleza e historia.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/e/eb/Pictograf%C3%ADas_en_Cerro_Colorado.JPG" class="card-img-top">
+        <div class="card-body">
+          <h5 class="card-title">Pictografías</h5>
+          <p class="card-text">Descubrí las pinturas indígenas más importantes del país.</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ✅ FOOTER -->
+<footer class="bg-dark text-light text-center py-3">
+  <p>Cerro Colorado — Turismo Cultural | 2025</p>
+</footer>
+
+
+<!-- ✅ Bootstrap JS -->
+<script 
+  src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
+</script>
+
+</body>
+</html>
